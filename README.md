@@ -1,10 +1,11 @@
+
 <h1 align="center">
   🚀 Task Management System
 </h1>
 
 <p align="center">
   <strong>A full-stack, role-based task management application built with the MERN stack (Supabase Edition).</strong><br>
-
+  
 </p>
 
 <p align="center">
@@ -23,8 +24,6 @@
 - **👥 Role-Based Access Control (RBAC):** 
   - **Admins:** Full control to create, edit, and assign tasks to users.
   - **Members:** View assigned tasks and update progress status.
-- **🎨 Premium UI/UX:** Custom "Midnight Aurora" dark theme built with React-Bootstrap for a modern, responsive experience.
-- **⚡ Blazing Fast:** Frontend powered by Vite for instant HMR and optimized production builds.
 - **☁️ Cloud Deployed:** Live and production-ready. Frontend hosted on Vercel, backend APIs hosted on Railway.
 
 ## 🛠️ Tech Stack
@@ -43,11 +42,68 @@
 
 ## 💻 Getting Started Locally
 
+To get a local copy up and running, follow these simple steps.
+
 ### Prerequisites
 
 - Node.js (v18 or higher)
 - npm or yarn
 - A Supabase account and project
+
+### Installation
+
+**1. Clone the repository**
+```bash
+git clone [https://github.com/YourUsername/Task-Management-System.git](https://github.com/YourUsername/Task-Management-System.git)
+cd Task-Management-System
+```
+
+**2. Setup the Backend**
+```bash
+cd backend
+npm install
+```
+Create a `.env` file in the `backend` directory and add the following:
+```env
+PORT=5000
+SUPABASE_URL=your_supabase_project_url
+SUPABASE_KEY=your_supabase_anon_key
+JWT_SECRET=your_super_secret_jwt_key
+```
+Start the backend server:
+```bash
+npm run dev
+```
+
+**3. Setup the Frontend**
+Open a new terminal window:
+```bash
+cd frontend
+npm install
+```
+Start the Vite development server:
+```bash
+npm run dev
+```
+
+## 📂 Project Structure
+
+```text
+Task-Management-System/
+├── backend/
+│   ├── controllers/    # Route logic handlers
+│   ├── routes/         # Express API routes
+│   ├── middleware/     # JWT verification & RBAC logic
+│   └── server.js        # Server entry point & Supabase connection
+└── frontend/
+    ├── src/
+    │   ├── api/        # Axios configuration & interceptors
+    │   ├── components/ 
+    │   ├── pages/      # Application views (Login, Dashboard, etc.)
+    │   └── App.jsx     # Main React component & Routing
+    ├── vercel.json     # Vercel SPA routing configuration
+    └── package.json
+```
 
 ## 👨‍💻 About the Developer
 
