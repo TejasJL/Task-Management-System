@@ -2,7 +2,7 @@ import axios from 'axios';
 
 const API = axios.create({
     // baseURL: import.meta.env.VITE_API_URL ||'http://localhost:5000/api';
-    baseURL:tasks-management-system-production.up.railway.app // Our backend URL
+   baseURL: 'https://tasks-management-system-production.up.railway.app/api' // Our backend URL
 });
 
 // This interceptor automatically attaches JWT token to every request
