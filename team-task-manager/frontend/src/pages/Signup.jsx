@@ -19,26 +19,28 @@ const Signup = () => {
     };
 
     return (
-        <div className="d-flex flex-column justify-content-center align-items-center" style={{ minHeight: '100vh' }}>
+        
+        <div className="d-flex flex-column justify-content-center align-items-center px-3" style={{ minHeight: '100vh', width: '100%' }}>
             
             {/* BRANDED TITLE SECTION */}
-            <div className="text-center mb-4">
+            <div className="text-center mb-4 w-100">
                 <h1 className="fw-bold mb-1" style={{ 
                     background: 'linear-gradient(to right, var(--purple-faint), var(--pink-soft))',
                     WebkitBackgroundClip: 'text',
                     WebkitTextFillColor: 'transparent',
-                    fontSize: '2.8rem',
+                    
+                    fontSize: 'calc(1.8rem + 1.5vw)', 
                     letterSpacing: '-1.5px'
                 }}>
                     Task Management System
                 </h1>
-                <p style={{ color: 'black', fontSize: '1.2rem', opacity: '0.8' }}>
+                <p style={{ color: 'black', fontSize: '1.1rem', opacity: '0.8' }}>
                     Join us to start managing your tasks efficiently.
                 </p>
             </div>
 
-            {/* SIGNUP CARD */}
-            <Card style={{ width: '450px' }} className="card shadow-lg">
+            
+            <Card style={{ width: '100%', maxWidth: '450px' }} className="card shadow-lg">
                 <Card.Body className="p-4">
                     <h3 className="text-center mb-4 fw-bold" style={{ color: 'white' }}>Create Account</h3>
                     
